@@ -2,7 +2,6 @@
 
 Unity prototype focused on building a **general-purpose wind and aerodynamic simulation environment for arbitrary physical objects** (`SimulateObject`), based on each object's mass, drag coefficient (`Cd`), and cross-sectional area (`A`). Currently tested with a controllable drone in an urban environment.
 
-> Built as a hands-on project for learning Unity and C#.
 
 ## Wind Model
 
